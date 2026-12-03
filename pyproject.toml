@@ -1,0 +1,8 @@
+[project]
+name = "datatools"
+version = "0.1.0"
+dependencies = ["pandas"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
